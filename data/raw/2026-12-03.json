@@ -1,0 +1,637 @@
+{
+ "date": "2026-12-03",
+ "fetched_at": "2026-12-03T14:58:36.849692+00:00",
+ "counts": {
+  "ai": 12,
+  "game": 12,
+  "tech": 12
+ },
+ "feeds": [
+  {
+   "feed": "https://www.theverge.com/rss/index.xml",
+   "source": "The Verge",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.theverge.com/rss/games/index.xml",
+   "source": "The Verge",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+   "source": "The Verge",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://techcrunch.com/feed/",
+   "source": "TechCrunch",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+   "source": "TechCrunch",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://feeds.arstechnica.com/arstechnica/index",
+   "source": "Ars Technica",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://arstechnica.com/gaming/feed/",
+   "source": "Ars Technica",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.wired.com/feed/rss",
+   "source": "Wired",
+   "entries": 50,
+   "error": null
+  },
+  {
+   "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+   "source": "Wired",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.engadget.com/rss.xml",
+   "source": "Engadget",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.tomshardware.com/feeds/all",
+   "source": "Tom's Hardware",
+   "entries": 50,
+   "error": null
+  },
+  {
+   "feed": "https://hnrss.org/frontpage?points=100",
+   "source": "Hacker News",
+   "entries": 18,
+   "error": null
+  },
+  {
+   "feed": "https://feeds.feedburner.com/ign/all",
+   "source": "IGN",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.gamespot.com/feeds/mashup/",
+   "source": "GameSpot",
+   "entries": 15,
+   "error": null
+  },
+  {
+   "feed": "https://www.polygon.com/rss/index.xml",
+   "source": "Polygon",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.eurogamer.net/feed",
+   "source": "Eurogamer",
+   "entries": 100,
+   "error": null
+  },
+  {
+   "feed": "https://www.pcgamer.com/rss/",
+   "source": "PC Gamer",
+   "entries": 50,
+   "error": null
+  },
+  {
+   "feed": "https://kotaku.com/rss",
+   "source": "Kotaku",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.rockpapershotgun.com/feed",
+   "source": "Rock Paper Shotgun",
+   "entries": 100,
+   "error": null
+  },
+  {
+   "feed": "https://www.gematsu.com/feed",
+   "source": "Gematsu",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://feeds.feedburner.com/venturebeat/SZYF",
+   "source": "VentureBeat",
+   "entries": 7,
+   "error": null
+  },
+  {
+   "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+   "source": "MIT Technology Review",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://openai.com/news/rss.xml",
+   "source": "OpenAI",
+   "entries": 1441,
+   "error": null
+  },
+  {
+   "feed": "https://blog.google/technology/ai/rss/",
+   "source": "Google AI",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://deepmind.google/blog/rss.xml",
+   "source": "Google DeepMind",
+   "entries": 100,
+   "error": null
+  },
+  {
+   "feed": "https://huggingface.co/blog/feed.xml",
+   "source": "Hugging Face",
+   "entries": 926,
+   "error": null
+  }
+ ],
+ "items": [
+  {
+   "id": "f289b3124f",
+   "source": "TechCrunch",
+   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+   "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+   "published": "2026-12-03T14:20:33+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "0dd4d83a4d",
+   "source": "Wired",
+   "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+   "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+   "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+   "comments": null,
+   "image": "https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/master/pass/IMG_1924.JPG",
+   "published": "2026-12-03T14:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "6e93406309",
+   "source": "Engadget",
+   "title": "Plaud One review: AI earbuds (almost) done right",
+   "summary": "Finally, an AI wearable that makes sense.",
+   "link": "https://www.engadget.com/2331559/plaud-one-review/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/l-intro-1796073368.jpg",
+   "published": "2026-12-03T14:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "1b35d1ca0f",
+   "source": "MIT Technology Review",
+   "title": "Rethinking governance for AI at scale",
+   "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+   "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "comments": null,
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
+   "published": "2026-12-03T14:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "2491d3d900",
+   "source": "Tom's Hardware",
+   "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies — November 30 study addresses theoretical attacks on post-quantum algorithms",
+   "summary": "Cries of encryption-devouring AI wolves that turned out to be sheep — a retrospective on the Anthropic paper that was rumored to break RSA",
+   "link": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/fBzyzqpP48fVbUj2vprqx9-1920-80.jpg",
+   "published": "2026-12-03T13:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "ff0b544740",
+   "source": "The Verge",
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-03T10:28:30+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "dd8a18a033",
+   "source": "Hacker News",
+   "title": "Anatomy of an AI Kill Chain",
+   "summary": "",
+   "link": "https://ai-killchain.airwars.org",
+   "comments": "https://news.ycombinator.com/item?id=50742477",
+   "image": null,
+   "published": "2026-12-03T08:18:38+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "89c5d2b005",
+   "source": "Hugging Face",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "summary": "",
+   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "comments": null,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+   "published": "2026-12-03T05:01:31+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "3008f3fd47",
+   "source": "TechCrunch",
+   "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+   "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+   "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2023/09/GettyImages-1474442258.jpg?resize=1200,675",
+   "published": "2026-12-03T01:44:59+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "9c2a27f47b",
+   "source": "VentureBeat",
+   "title": "NSA cites AI discoveries in encryption warning — and a cryptographer says the threat may not require quantum computers",
+   "summary": "The National Security Agency on Wednesday told owners, operators and vendors of national security systems to speed up their move to post-quantum cryptography immediately. Read more",
+   "link": "https://venturebeat.com/security/nsa-cites-ai-discoveries-in-encryption-warning-as-a-cryptographer-says-the-threat-may-not-require-quantum-computers",
+   "comments": null,
+   "image": "https://images.ctfassets.net/jdtwqhzvc2n1/1glFk24tUXbUIjPpGKMc8L/5d0e46e5b1f8094e2ad4ff3410194d9d/Gemini_Generated_Image_l37kibl37kibl37k.jpeg?w=1200&q=80",
+   "published": "2026-12-03T00:25:23+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "f2921a4160",
+   "source": "OpenAI",
+   "title": "The demand for frontier intelligence",
+   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+   "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "comments": null,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-02T20:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "2f48306cef",
+   "source": "Ars Technica",
+   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+   "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+   "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "comments": null,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+   "published": "2026-12-02T19:21:36+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "094197f7c2",
+   "source": "Polygon",
+   "title": "The Witcher 4 Officially Set for Big Reveal at The Game Awards",
+   "summary": "The Game Awards 2026 will feature a new look at The Witcher 4, CD Projekt Red and Geoff Keighley have revealed.",
+   "link": "https://www.polygon.com/the-witcher-4-news-the-game-awards-2026/",
+   "comments": null,
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-witcher-4-ciri.jpg",
+   "published": "2026-12-03T14:56:38+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "a5cf88e875",
+   "source": "PC Gamer",
+   "title": "GOG wants photos of your big box PC games",
+   "summary": "For a thing it's doing.",
+   "link": "https://www.pcgamer.com/software/platforms/gog-wants-photos-of-your-big-box-pc-games/",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/qF6XqXSRCGmUV2NEYDBmPA-1920-80.jpg",
+   "published": "2026-12-03T14:53:55+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "493fdb53eb",
+   "source": "Eurogamer",
+   "title": "Why is Nintendo reportedly pushing for digital versions of games? Because boxed releases are far \"less profitable\", apparently",
+   "summary": "Nintendo is currently facing an ongoing battle with how it chooses to distribute games. As major platform-holders like Sony ready themselves for a controversial 'all digital future' , Nintendo is experimenting with a variety of methods to thread the needle between physical and digital distribution. Over the past few days, Nintendo attracted the fury of online commenters by confirming the first of its 2027 Switch 2 exclusives, Kirby and the World…",
+   "link": "https://www.eurogamer.net/nintendo-game-key-cards-profit-digital-kirby",
+   "comments": null,
+   "image": "https://assetsio.gnwcdn.com/game-key-card-s2-kirby.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "published": "2026-12-03T14:45:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "7e7da42250",
+   "source": "Gematsu",
+   "title": "Arctic Eggs for PS5, Switch launches December 10",
+   "summary": "The PlayStation 5 and Switch versions of cooking simulation game Arctic Eggs will launch on …",
+   "link": "https://www.gematsu.com/2026/12/arctic-eggs-for-ps5-switch-launches-december-10",
+   "comments": null,
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Arctic-Eggs_12-03-26.jpg",
+   "published": "2026-12-03T14:34:29+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "43a95e0e40",
+   "source": "The Verge",
+   "title": "Backbone made a free PC game streaming app for phones and TVs, and it rules",
+   "summary": "Backbone's phone-gripping controllers are great, and its mobile app has long been a convenient way to stream console games on the go. Now Backbone is adding PC game streaming to the menu - and it's free even if you don't have one of the company's controllers. Launching alongside its new and feature-packed $99 PlayStation-branded Neo […]",
+   "link": "https://www.theverge.com/tech/1048236/backbone-pc-remote-play-streaming-apple-tv-roku-hands-on",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/marathonbackbone.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-03T14:30:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "cc18741163",
+   "source": "GameSpot",
+   "title": "Super Smash Bros. Melee’s Fans Have Finally Taken The Game Apart",
+   "summary": "Super Smash Bros. Melee is celebrating its 25-year anniversary today, December 3, 2026. Below, we detail how fans' decades-long project to study the game's systems is only just beginning. Turning Link into a rocket with bombs. Finding a secret berry texture. Discovering a technique with the wonderfully unwieldy name Koopabackdashwaveslide Hoverwalkmoonland. Years after its release, Super Smash Bros. Melee players are still finding new things hid…",
+   "link": "https://www.gamespot.com/articles/super-smash-bros-melees-fans-have-finally-taken-the-game-apart/",
+   "comments": null,
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/3763074-smashmelee_c5a694.jpg?w=1200",
+   "published": "2026-12-03T14:30:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "704181cbfd",
+   "source": "Kotaku",
+   "title": "eBay Caps Game Informer Vault Auction At $100 Million As Former Staff Speak Up: ‘Donate It Or Give It Back To Us So We Can’",
+   "summary": "The collection includes priceless artifacts from the video game industry's past",
+   "link": "https://kotaku.com/ebay-caps-game-informer-vault-auction-at-100-million-as-former-staff-speak-up-donate-it-or-give-it-back-to-us-so-we-can-2001003272",
+   "comments": null,
+   "image": "https://kotaku.com/app/uploads/2026/12/ebay-gamestop-1280x705.jpg",
+   "published": "2026-12-03T14:27:07+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "7314e5b9ab",
+   "source": "IGN",
+   "title": "Rockstar Hinted At GTA 6's Big Early Game Twist Without Any Of Us Realizing",
+   "summary": "GTA 6 pre-release screenshots of Lucia included a major clue that fans missed at the time.",
+   "link": "https://www.ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing",
+   "comments": null,
+   "image": "https://assets-prd.ignimgs.com/2026/12/03/lucia-caminos-10-1796302191126.jpg",
+   "published": "2026-12-03T13:13:09+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "a9c31e7f24",
+   "source": "Rock Paper Shotgun",
+   "title": "\"A bit of a blur\": having escaped the Xboxalypse, State of Decay 3 finally has a new publisher and an early access date",
+   "summary": "State of Decay 3 developers Undead Labs are no longer in quite such a state of decay. Having parted ways from Microsoft and Xbox this summer , they've finally secured a new publisher, Star Wars: Galactic Racer outfit Secret Mode, and are planning to bring their open world zombie survival game to Steam early access on 2nd March 2027. Hopefully, there will be no further layoffs in the meantime. Read more",
+   "link": "https://www.rockpapershotgun.com/a-bit-of-a-blur-having-escaped-the-xboxalypse-state-of-decay-3-finally-has-a-new-publisher-and-an-early-access-date",
+   "comments": null,
+   "image": "https://assetsio.gnwcdn.com/state-of-decay-3-headline-steam.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "published": "2026-12-03T12:30:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "348067d948",
+   "source": "Wired",
+   "title": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
+   "summary": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price.",
+   "link": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
+   "comments": null,
+   "image": "https://media.wired.com/photos/6b10934d578785c4b9df6d4a/master/pass/ROG%20Xbox%20Ally%20X20%20Bundle%20SOURCE%20Asus.jpg",
+   "published": "2026-12-03T12:00:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "11572af4ed",
+   "source": "Tom's Hardware",
+   "title": "Epic Games brings Fortnite to Linux with EAC v2, but Steam Deck and Steam Machine miss out",
+   "summary": "Epic Games has successfully tested EAC for Linux v2 and Fortnite on Bazzite, CachyOS, Fedora, Omarchy, and Ubuntu.",
+   "link": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/TuUrJ7mPPTzDMN7HfGCwiA-1920-80.jpg",
+   "published": "2026-12-03T11:30:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "fe9d86525b",
+   "source": "Engadget",
+   "title": "Nikon's new flagship Z70 DX camera offers 41MP and 8K 60 fps RAW video",
+   "summary": "Nikon has unveiled the Z70, its new flagship APS-C mirrorless camera with a 41-megapixel sensor.",
+   "link": "https://www.engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/l-intro-1796292856.jpg",
+   "published": "2026-12-03T10:15:29+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "6b1dd38e55",
+   "source": "Ars Technica",
+   "title": "Flock cuts 28% of its workforce as surveillance backlash grows",
+   "summary": "Flock is realizing that mass surveillance has a PR problem.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+   "comments": null,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-1024x648.jpg",
+   "published": "2026-12-03T14:50:20+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "799bbb7496",
+   "source": "Tom's Hardware",
+   "title": "Nvidia made a secret agreement with the Chinese Communist Party, House Select claims",
+   "summary": "The House Select Committee on China accuses Nvidia of systematic negligence of U.S. national security concerns.",
+   "link": "https://www.tomshardware.com/tech-industry/policy/nvidia-made-a-secret-agreement-with-the-chinese-communist-party-house-select-claims-jensen-huang-showed-alarming-lack-of-knowledge-regarding-ccp-espionage-in-taiwan-more",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/Kjestg9jiuvnbE868dhwjf-1920-80.jpg",
+   "published": "2026-12-03T14:30:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "55b543ac41",
+   "source": "TechCrunch",
+   "title": "Ford rethinks hands-free driving from the chip up, starting with its Fathom electric truck",
+   "summary": "Ford said Wednesday the advanced driving system is inexpensive enough to make the hardware standard on all Fathom vehicles, which are expected to go on sale in 2027 with a planned starting price of $28,350.",
+   "link": "https://techcrunch.com/2026/12/03/ford-rethinks-hands-free-driving-from-the-chip-up-starting-with-its-fathom-electric-truck/",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ford_Latitude.jpg?resize=1200,675",
+   "published": "2026-12-03T14:09:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "12f3efe1a5",
+   "source": "Ars Technica",
+   "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+   "summary": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
+   "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+   "comments": null,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS-1152x648.jpg",
+   "published": "2026-12-03T14:00:19+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "5cd96559c1",
+   "source": "The Verge",
+   "title": "Can Ford democratize hands-free driving?",
+   "summary": "When it goes on sale next year, Ford's all-new Fathom electric truck will have some unexpected perks, like bidirectional charging, embedded Apple Maps, and a sleek, aerodynamic shape for improved battery range. But the Fathom will also have something most sub-$30,000 vehicles don't typically include in their list of features: a hands-free highway driving system. […]",
+   "link": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Ford-Fathom-Camo.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-03T14:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "13a43dd3df",
+   "source": "Wired",
+   "title": "Motorola Signature 27 Review: Daring and Decadent",
+   "summary": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
+   "link": "https://www.wired.com/review/motorola-signature-27/",
+   "comments": null,
+   "image": "https://media.wired.com/photos/6b10dc01b13083be21219660/master/pass/Review--Motorola-Signature-27.jpg",
+   "published": "2026-12-03T14:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "7776d221b8",
+   "source": "Engadget",
+   "title": "Snap Specs review: Standalone AR glasses are neat, all the bugs are not",
+   "summary": "Hand tracking fails are incredibly frustrating on a product that costs over $2,000.",
+   "link": "https://www.engadget.com/2334218/snap-specs-review/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/snap-specs-review-standalone-ar-glasses-are-neat-all-the-bugs-are-not/l-intro-1796245294.jpg",
+   "published": "2026-12-03T14:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "e30a2ec6d3",
+   "source": "TechCrunch",
+   "title": "Flo expands into telehealth with Flo Clinic, acquisition of Elektra Health",
+   "summary": "Flo Clinic will initially offer care for perimenopause, with plans to expand into other areas of reproductive, hormonal, and overall health in the coming months.",
+   "link": "https://techcrunch.com/2026/12/03/flo-expands-into-telehealth-with-flo-clinic-acquisition-of-elektra-health/",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Copy-of-Flo-App-3.jpg?resize=1200,800",
+   "published": "2026-12-03T14:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "cf1aabe355",
+   "source": "The Verge",
+   "title": "Xgimi is introducing a laser engraver with a projector that previews your design",
+   "summary": "After expanding from projectors to smart glasses earlier this year with its MemoMind One, Xgimi is once again leveraging its expertise in optics for a new product line that will focus on precision creative tools. The first device from Xgimi's new MakeZen brand will be a laser engraver that incorporates a projector so you can […]",
+   "link": "https://www.theverge.com/tech/1048833/xgimi-makezen-laser-engraver-projector-diy",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/makezen1.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-03T14:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "d32c8b2e4f",
+   "source": "Wired",
+   "title": "Farts Are Taking Over the Internet",
+   "summary": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
+   "link": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
+   "comments": null,
+   "image": "https://media.wired.com/photos/6b108e13386974474b21671c/master/pass/Fart-Content-Culture.jpg",
+   "published": "2026-12-03T14:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "9d87067246",
+   "source": "Tom's Hardware",
+   "title": "Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm",
+   "summary": "A British Columbia homeowner was thrown in jail for a day as a dozen Canadian Mounties uncovered a North Korean laptop farm at their property.",
+   "link": "https://www.tomshardware.com/tech-industry/cyber-security/canadian-mounties-raid-home-of-unwitting-occupant-hosting-north-korean-laptop-farm-perp-was-recruited-via-fiverr-in-exchange-for-a-20-percent-cut-of-workers-income",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/yvrmUTKvU5eVFu4yhFuvRc-1920-80.jpg",
+   "published": "2026-12-03T13:52:34+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "81b772761e",
+   "source": "Hacker News",
+   "title": "Cloudflare will be fully post-quantum in 2027",
+   "summary": "",
+   "link": "https://blog.cloudflare.com/project-quantum-leap/",
+   "comments": "https://news.ycombinator.com/item?id=50744609",
+   "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW4A9XHK978VWC1J7FZFR2.01M8XW4AMK5YM74353F3PXW3B8.png",
+   "published": "2026-12-03T12:26:38+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  }
+ ]
+}
