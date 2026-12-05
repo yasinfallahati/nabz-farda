@@ -1,0 +1,637 @@
+{
+ "date": "2026-12-05",
+ "fetched_at": "2026-12-05T16:25:41.554999+00:00",
+ "counts": {
+  "ai": 12,
+  "game": 12,
+  "tech": 12
+ },
+ "feeds": [
+  {
+   "feed": "https://www.theverge.com/rss/index.xml",
+   "source": "The Verge",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.theverge.com/rss/games/index.xml",
+   "source": "The Verge",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+   "source": "The Verge",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://techcrunch.com/feed/",
+   "source": "TechCrunch",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+   "source": "TechCrunch",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://feeds.arstechnica.com/arstechnica/index",
+   "source": "Ars Technica",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://arstechnica.com/gaming/feed/",
+   "source": "Ars Technica",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.wired.com/feed/rss",
+   "source": "Wired",
+   "entries": 50,
+   "error": null
+  },
+  {
+   "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+   "source": "Wired",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.engadget.com/rss.xml",
+   "source": "Engadget",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.tomshardware.com/feeds/all",
+   "source": "Tom's Hardware",
+   "entries": 50,
+   "error": null
+  },
+  {
+   "feed": "https://hnrss.org/frontpage?points=100",
+   "source": "Hacker News",
+   "entries": 14,
+   "error": null
+  },
+  {
+   "feed": "https://feeds.feedburner.com/ign/all",
+   "source": "IGN",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.gamespot.com/feeds/mashup/",
+   "source": "GameSpot",
+   "entries": 15,
+   "error": null
+  },
+  {
+   "feed": "https://www.polygon.com/rss/index.xml",
+   "source": "Polygon",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.eurogamer.net/feed",
+   "source": "Eurogamer",
+   "entries": 100,
+   "error": null
+  },
+  {
+   "feed": "https://www.pcgamer.com/rss/",
+   "source": "PC Gamer",
+   "entries": 50,
+   "error": null
+  },
+  {
+   "feed": "https://kotaku.com/rss",
+   "source": "Kotaku",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.rockpapershotgun.com/feed",
+   "source": "Rock Paper Shotgun",
+   "entries": 100,
+   "error": null
+  },
+  {
+   "feed": "https://www.gematsu.com/feed",
+   "source": "Gematsu",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://feeds.feedburner.com/venturebeat/SZYF",
+   "source": "VentureBeat",
+   "entries": 7,
+   "error": null
+  },
+  {
+   "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+   "source": "MIT Technology Review",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://openai.com/news/rss.xml",
+   "source": "OpenAI",
+   "entries": 1446,
+   "error": null
+  },
+  {
+   "feed": "https://blog.google/technology/ai/rss/",
+   "source": "Google AI",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://deepmind.google/blog/rss.xml",
+   "source": "Google DeepMind",
+   "entries": 100,
+   "error": null
+  },
+  {
+   "feed": "https://huggingface.co/blog/feed.xml",
+   "source": "Hugging Face",
+   "entries": 928,
+   "error": null
+  }
+ ],
+ "items": [
+  {
+   "id": "027e6e5bb2",
+   "source": "TechCrunch",
+   "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+   "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+   "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/Pebble-ring.jpg?resize=1200,675",
+   "published": "2026-12-05T16:15:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "0c676e98dd",
+   "source": "Engadget",
+   "title": "How to get better answers from Perplexity",
+   "summary": "Perplexity sources every claim, but that doesn't make it right. Here's how to prompt it better and why you should still check the links yourself.",
+   "link": "https://www.engadget.com/2331643/how-get-better-answers-perplexity/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/how-to-get-better-answers-from-perplexity/l-intro-1795814811.jpg",
+   "published": "2026-12-05T15:30:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "cebc83b1be",
+   "source": "Engadget",
+   "title": "How to access the redesigned ChatGPT app",
+   "summary": "The redesigned ChatGPT app is reaching more subscribers, and it comes with a new way to get to OpenAI's Dot agents. Here's how to switch it on.",
+   "link": "https://www.engadget.com/2335533/how-to-access-redesigned-chatgpt-app/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/how-to-access-the-redesigned-chatgpt-app/l-intro-1796333189.jpg",
+   "published": "2026-12-05T13:45:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "46dcd412a3",
+   "source": "Wired",
+   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+   "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "comments": null,
+   "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+   "published": "2026-12-05T13:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "560562eade",
+   "source": "Tom's Hardware",
+   "title": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
+   "summary": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/A82PGoHMrF6q929mZe4eg6-1920-80.png",
+   "published": "2026-12-05T12:42:33+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "2ced144ca3",
+   "source": "Hacker News",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "summary": "",
+   "link": "https://echo.ls/dots-cwc/",
+   "comments": "https://news.ycombinator.com/item?id=50768834",
+   "image": null,
+   "published": "2026-12-05T00:32:42+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "c41741ad76",
+   "source": "TechCrunch",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+   "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+   "published": "2026-12-05T00:14:47+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "f6df927a6a",
+   "source": "The Verge",
+   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+   "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+   "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-04T23:32:35+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "a2c3dadb72",
+   "source": "Ars Technica",
+   "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+   "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+   "comments": null,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
+   "published": "2026-12-04T22:52:03+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "b0eeecb6e5",
+   "source": "VentureBeat",
+   "title": "After the NSA's encryption warning, a former Navy cryptologist recommends upgrading key exchange before digital signatures",
+   "summary": "The U.K.’s National Cyber Security Centre (NCSC) confirmed Thursday that a new cryptographic discovery affects algorithms now in use, The Record reported. One day earlier, the NSA advised national security system owners, operators and vendors to “immediately accelerate” their transition to post-quantum cryptography, which is designed to resist attacks from quantum computers. Neither agency has said which algorithms the discovery affects. Read mo…",
+   "link": "https://venturebeat.com/security/after-the-nsas-encryption-warning-a-former-navy-cryptologist-recommends-upgrading-key-exchange-before-digital-signatures",
+   "comments": null,
+   "image": "https://images.ctfassets.net/jdtwqhzvc2n1/6M0RvAT6QyVNim9KBQ00FP/da8004efa61726dd85680c9344804641/Gemini_Generated_Image_43xzow43xzow43xz.jpeg?w=1200&q=80",
+   "published": "2026-12-04T21:13:57+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "9d20888656",
+   "source": "OpenAI",
+   "title": "Expanding AI access for California’s public servants",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "link": "https://openai.com/index/expanding-ai-access-california-government/",
+   "comments": null,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-04T16:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "294380d1fa",
+   "source": "Multiverse Computing",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "summary": "",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "comments": null,
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+   "published": "2026-12-04T15:30:06+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "d01ce94a38",
+   "source": "Tom's Hardware",
+   "title": "Corsair TC80 Gaming Chair Review: A balance of affordability and comfort",
+   "summary": "The Corsair TC80 Gaming Chair is a budget-friendly option that prioritizes comfort over features.",
+   "link": "https://www.tomshardware.com/peripherals/gaming-chairs/corsair-tc80-gaming-chair-review",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/pjrmgoKBtKbTKodDFoGMB7-1920-80.jpg",
+   "published": "2026-12-05T16:13:39+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "fbd20f1204",
+   "source": "PC Gamer",
+   "title": "The great RPG debate: Should we give crafting in RPGs the boot?",
+   "summary": "Or is crafting a +1 longsword a critical part of the adventure?",
+   "link": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/w5nsTFZBfZEpoNe7zsVR4N-1920-80.jpg",
+   "published": "2026-12-05T16:00:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "04684ecaef",
+   "source": "The Verge",
+   "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+   "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. […]",
+   "link": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-05T15:58:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "768d506a5e",
+   "source": "Bibliothèque nationale de France",
+   "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+   "summary": "The entrusted Bibliothèque nationale de France with never-before-seen materials from GTA 6's development",
+   "link": "https://www.bnf.fr/sites/default/files/2026-12/DP%20-%20BNF%20x%20ROCKSTAR_WEB.pdf",
+   "comments": null,
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/grand-theft-auto-6-jason-and-lucia-kiss.jpg",
+   "published": "2026-12-05T15:53:48+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "cd6d1bdab0",
+   "source": "nWay",
+   "title": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
+   "summary": "Offline modes will still be playable for those who own nWay's fighter.",
+   "link": "https://battleforthegrid.com/blogs/news/an-update-on-power-rangers-battle-for-the-grid",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/t43eSnrHrgRvHFB4yn3WvK-1920-80.jpg",
+   "published": "2026-12-05T15:36:54+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "8007ab01d5",
+   "source": "Tom's Hardware",
+   "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
+   "summary": "The HP HyperX Omen 15 combines a 16-core Ryzen 9 processor, RTX 5070 graphics, and an 180 Hz 2.5K display to deliver a compelling gaming experience.",
+   "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/BSbQaTBjW9DnwN48u4Lw4M-1920-80.jpg",
+   "published": "2026-12-05T15:11:20+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "b3e57211ee",
+   "source": "IGN",
+   "title": "Another 99 Incredible Details in GTA 6",
+   "summary": "The moment we finalised our first dive into GTA 6’s astonishing attention to detail, GTA 6 immediately provided another avalanche of examples!",
+   "link": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
+   "comments": null,
+   "image": "https://assets-prd.ignimgs.com/2026/12/04/gta6-another99details-blogroll3-1796352206911.jpg",
+   "published": "2026-12-05T15:00:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "aeb3049503",
+   "source": "Gematsu",
+   "title": "Silver Palace version 1.0 ‘Burned to Cinders’ launch trailer, details",
+   "summary": "Publisher Elementa and developer Silver Studio shared the official launch trailer and new information for …",
+   "link": "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details",
+   "comments": null,
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Silver-Palace_2026_12-05-26_004.jpg",
+   "published": "2026-12-05T12:45:31+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "5370caef41",
+   "source": "Rock Paper Shotgun",
+   "title": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists",
+   "summary": "You're knocking back your third flagon of mead when the stranger slides onto the bench in front of you, a towering figure decked in scarlet fur, eyes glinting through a thicket of coarse white hair. One enormous gloved hand beckons the tavernkeeper to refill your cup. The other tosses a pouch of chocolate coins across the table. The stranger has a job for a person of your... talents. They want you to go steal a PC game they've taken a liking to.…",
+   "link": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
+   "comments": null,
+   "image": "https://assetsio.gnwcdn.com/Thousand-Hells-Advent-Calendar-2026.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "published": "2026-12-05T12:00:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "df1fc55ae4",
+   "source": "Eurogamer",
+   "title": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+   "summary": "\"Next time with our games, when the title or logo shows, we're just gonna have someone say the word,\" laughs Naphtali Faulkner, founder of Origame Digital, the studio behind Umurangi Generation and most recently, the critically acclaimed Penguin Colony. \"It's got a little bit of a common notation to origami – that was kind of one of the reasons we chose that,\" Faulkner says, \"but the idea with the studio name was original games from the original…",
+   "link": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+   "comments": null,
+   "image": "https://assetsio.gnwcdn.com/penguin-colony-1.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "published": "2026-12-05T11:40:40+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "923cbb3190",
+   "source": "GameSpot",
+   "title": "Forget Starfighter, Star Wars: Galactic Racer Lets You Become An Action Star For Its Lowest Price Yet",
+   "summary": "I’m a bit of a Star Wars nerd. No, not one who argues about which trilogy is best or whether the shows are good enough—I’ve just always loved the galaxy far, far away. It’s much bigger than the Skywalkers, and when it comes to the games, moving away from the iconic family has often proven to be for the better. For example, Star Wars: Galactic Racer is a sci-fi-loving racing fan’s dream, especially at a lower price than ever. It combines the adre…",
+   "link": "https://www.gamespot.com/articles/forget-starfighter-star-wars-galactic-racer-lets-you-become-an-action-star-for-its-lowest-price-yet/",
+   "comments": null,
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-star-wars-galactic-racer-deal.jpg?w=1200",
+   "published": "2026-12-05T11:00:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "bf6e5e860b",
+   "source": "Kotaku",
+   "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
+   "summary": "Bring on the booty",
+   "link": "https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259",
+   "comments": null,
+   "image": "https://kotaku.com/app/uploads/2026/12/wow-forever-raid-4-1280x720.jpg",
+   "published": "2026-12-04T23:02:16+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "7fa9566ed1",
+   "source": "Engadget",
+   "title": "The pros and cons of putting a case on your MacBook",
+   "summary": "Thinking about a case for your MacBook? Cases can help with some risks but not others, and they come with a few catches. See if one makes sense for you.",
+   "link": "https://www.engadget.com/2331658/pros-cons-macbook-cases/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-putting-a-case-on-your-macbook/l-intro-1795806942.jpg",
+   "published": "2026-12-05T16:15:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "40ced2ba4e",
+   "source": "The Verge",
+   "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+   "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching […]",
+   "link": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-05T16:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "52de2b37e1",
+   "source": "Engadget",
+   "title": "Why it's important to regularly clean your PC",
+   "summary": "Ignoring dust and grime can cause your PC to overheat, drop frames and die prematurely. Find out why regular hardware and software cleaning is essential.",
+   "link": "https://www.engadget.com/2331655/why-important-regularly-clean-pc/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-pc/l-intro-1795627116.jpg",
+   "published": "2026-12-05T16:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "f9fe27b8a1",
+   "source": "TechCrunch",
+   "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+   "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+   "link": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/iphone-duo-GettyImages-2303814147.jpg?w=1024",
+   "published": "2026-12-05T15:18:36+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "eb0fa71185",
+   "source": "The Verge",
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-05T15:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "29b06eed23",
+   "source": "Tom’s Hardware",
+   "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+   "summary": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
+   "link": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/pQRtDqEKCsjFZP2A4HFUPQ-1920-80.jpg",
+   "published": "2026-12-05T14:47:15+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "7e1005cac9",
+   "source": "Tom's Hardware",
+   "title": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space",
+   "summary": "Beijing claims that the Shiyan-33 is for \"scientific experiments related to space environment exploration.\"",
+   "link": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/5qbfixxoZHP7PinekFtUCA-1920-80.png",
+   "published": "2026-12-05T14:06:03+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "4b13a3e496",
+   "source": "Ars Technica",
+   "title": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+   "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+   "comments": null,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vanity-1152x648.jpg",
+   "published": "2026-12-05T12:00:40+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "93686f6fbe",
+   "source": "Wired",
+   "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+   "summary": "The James Webb Space Telescope has recorded many of these mysterious spots, and finding the oldest ones might help uncover how these enigmatic cosmic structures came to be.",
+   "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
+   "comments": null,
+   "image": "https://media.wired.com/photos/6b11ee8d4b3d750af2b3abb7/master/pass/potm2505a%20(1).jpg",
+   "published": "2026-12-05T12:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "0994248539",
+   "source": "Hacker News",
+   "title": "Google Play Integrity locks out alternative operating systems",
+   "summary": "",
+   "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "comments": "https://news.ycombinator.com/item?id=50770970",
+   "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+   "published": "2026-12-05T06:44:19+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "1df613d9bd",
+   "source": "SEC EDGAR",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+   "link": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+   "published": "2026-12-05T01:29:08+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "40611cc1cd",
+   "source": "Ars Technica",
+   "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+   "summary": "LA used 100+ people and 2 helicopters in search for man.",
+   "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+   "comments": null,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg",
+   "published": "2026-12-04T22:14:15+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  }
+ ]
+}
