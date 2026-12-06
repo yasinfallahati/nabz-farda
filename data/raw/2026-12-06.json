@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-06",
+  "fetched_at": "2026-12-06T15:28:59+00:00",
+  "counts": {
+    "ai": 2,
+    "tech": 2,
+    "game": 2
+  },
+  "feeds": 6,
+  "items": [
+    {
+      "id": "b3904570a9",
+      "source": "Epic Games",
+      "title": "Fortnite Infinite: Victory Is Only the Beginning",
+      "summary": "",
+      "link": "https://www.fortnite.com/news/fortnite-infinite-victory-is-only-the-beginning",
+      "comments": null,
+      "image": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:80/cmxamlj9m0cbe07oiazkga7mm",
+      "published": "2026-12-05T00:00:00+00:00",
+      "category": "game",
+      "title_fa": "",
+      "summary_fa": ""
+    },
+    {
+      "id": "e60e38ec0b",
+      "source": "Anthropic / OpenAI",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "comments": null,
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "published": "2026-12-05T00:00:00+00:00",
+      "category": "ai",
+      "title_fa": "",
+      "summary_fa": ""
+    },
+    {
+      "id": "660ba0fa50",
+      "source": "Xbox Wire",
+      "title": "Next Week on XBOX: New Games for December 7 to 11",
+      "summary": "",
+      "link": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/",
+      "comments": null,
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/nwox-hero-eca30568fc825e762f24.jpg",
+      "published": "2026-12-04T15:00:00+00:00",
+      "category": "game",
+      "title_fa": "",
+      "summary_fa": ""
+    },
+    {
+      "id": "a7a4aabf90",
+      "source": "Microsoft AI",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "summary": "",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "comments": null,
+      "image": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+      "published": "2026-12-03T17:02:08+00:00",
+      "category": "ai",
+      "title_fa": "",
+      "summary_fa": ""
+    },
+    {
+      "id": "aa19a9bfe8",
+      "source": "NASA Science",
+      "title": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist",
+      "summary": "",
+      "link": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+      "comments": null,
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/spacecraft-illustrations/Europa-Clipper-Earth-Flyby-Complete-16x9.jpg?w=1024&h=576&fit=clip",
+      "published": "2026-12-03T19:28:26-05:00",
+      "category": "tech",
+      "title_fa": "",
+      "summary_fa": ""
+    },
+    {
+      "id": "6a708b312c",
+      "source": "About Amazon",
+      "title": "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo satellites",
+      "summary": "",
+      "link": "https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal",
+      "comments": null,
+      "image": "https://assets.aboutamazon.com/dims4/default/131277e/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F52%2Fbe%2F292164004366af06a819eb82201b%2Famazon-leo-blue-origin-hero-amazon-news-nb-120326.jpg",
+      "published": "2026-12-03T10:31:03+00:00",
+      "category": "tech",
+      "title_fa": "",
+      "summary_fa": ""
+    }
+  ]
+}
