@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://nabz-farda.vercel.app/</loc><lastmod>2026-12-06T15:29:12+00:00</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
-<url><loc>https://nabz-farda.vercel.app/news/</loc><lastmod>2026-12-06T15:29:12+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
-<url><loc>https://nabz-farda.vercel.app/automation/</loc><lastmod>2026-12-06T15:29:12+00:00</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
-<url><loc>https://nabz-farda.vercel.app/about/</loc><lastmod>2026-12-06T15:29:12+00:00</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://nabz-farda.vercel.app/search/</loc><lastmod>2026-12-06T15:29:12+00:00</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://nabz-farda.vercel.app/</loc><lastmod>2026-12-07T15:34:54+00:00</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url>
+<url><loc>https://nabz-farda.vercel.app/news/</loc><lastmod>2026-12-07T15:34:54+00:00</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://nabz-farda.vercel.app/automation/</loc><lastmod>2026-12-07T15:34:54+00:00</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+<url><loc>https://nabz-farda.vercel.app/about/</loc><lastmod>2026-12-07T15:34:54+00:00</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://nabz-farda.vercel.app/search/</loc><lastmod>2026-12-07T15:34:54+00:00</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+<url><loc>https://nabz-farda.vercel.app/news/2026-12-07/</loc><lastmod>2026-12-07T15:34:54+00:00</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
 <url><loc>https://nabz-farda.vercel.app/news/2026-12-06/</loc><lastmod>2026-12-06T15:29:12+00:00</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
 <url><loc>https://nabz-farda.vercel.app/news/2026-12-05/</loc><lastmod>2026-12-05T16:27:31+00:00</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
 <url><loc>https://nabz-farda.vercel.app/news/2026-12-03/</loc><lastmod>2026-12-03T15:06:16+00:00</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
@@ -31,6 +32,12 @@
 <url><loc>https://nabz-farda.vercel.app/news/2026-10-03/</loc><lastmod>2026-10-03T22:56:03+00:00</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
 <url><loc>https://nabz-farda.vercel.app/news/2026-10-02/</loc><lastmod>2026-10-03T22:49:21+00:00</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
 <url><loc>https://nabz-farda.vercel.app/news/2026-10-01/</loc><lastmod>2026-10-03T22:49:20+00:00</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+<url><loc>https://nabz-farda.vercel.app/news/2026-12-07/b9ae7f42d2</loc><lastmod>2026-12-07T12:00:00+00:00</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://nabz-farda.vercel.app/news/2026-12-07/7c1ea7018f</loc><lastmod>2026-12-04T18:00:00+00:00</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://nabz-farda.vercel.app/news/2026-12-07/ac4a89519a</loc><lastmod>2026-12-04T16:00:00+00:00</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://nabz-farda.vercel.app/news/2026-12-07/269af86b97</loc><lastmod>2026-12-04T16:00:00+00:00</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://nabz-farda.vercel.app/news/2026-12-07/c8c63e37a7</loc><lastmod>2026-12-03T17:00:00+00:00</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://nabz-farda.vercel.app/news/2026-12-07/240cfb87ee</loc><lastmod>2026-11-27T20:00:00+00:00</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://nabz-farda.vercel.app/news/2026-12-06/b3904570a9</loc><lastmod>2026-12-05T00:00:00+00:00</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://nabz-farda.vercel.app/news/2026-12-06/e60e38ec0b</loc><lastmod>2026-12-05T00:00:00+00:00</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://nabz-farda.vercel.app/news/2026-12-06/660ba0fa50</loc><lastmod>2026-12-04T15:00:00+00:00</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>

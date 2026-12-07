@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-07",
+  "fetched_at": "2026-12-07T15:30:00+00:00",
+  "counts": {
+    "tech": 2,
+    "gaming": 2,
+    "ai": 2
+  },
+  "feeds": [],
+  "items": [
+    {
+      "id": "b9ae7f42d2",
+      "source": "NASA",
+      "title": "Roman First Images",
+      "summary": "Roman First Images",
+      "link": "https://www.nasa.gov/romanfirstimages/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-07T12:00:00+00:00",
+      "category": "tech",
+      "title_fa": "ناسا امشب نخستین تصاویر تلسکوپ رومن را نشان می‌دهد",
+      "summary_fa": "ناسا برای نخستین نمایش عمومی تصاویر تلسکوپ فضایی نانسی گریس رومن ساعت ۲۰:۳۰ به وقت جهانی را اعلام کرده است؛ در ایران، از نیمه‌شب سه‌شنبه."
+    },
+    {
+      "id": "c8c63e37a7",
+      "source": "Qualcomm",
+      "title": "Qualcomm on-device AI demonstrations at NeurIPS",
+      "summary": "Qualcomm on-device AI demonstrations at NeurIPS",
+      "link": "https://www.qualcomm.com/news/onq/2026/12/qualcomm-ai-research-neurips-2026",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-03T17:00:00+00:00",
+      "category": "tech",
+      "title_fa": "کوالکام در NeurIPS ساخت ویدیو روی موبایل را به نمایش می‌گذارد",
+      "summary_fa": "کوالکام می‌گوید دموی MobileWan با مدلی در مقیاس پنج میلیارد پارامتر روی گوشی اجرا می‌شود؛ فعلاً درباره یک نمایش پژوهشی حرف می‌زنیم، نه عرضه عمومی."
+    },
+    {
+      "id": "ac4a89519a",
+      "source": "OpenAI Mathematics",
+      "title": "Exotic four-spheres and the smooth Poincaré conjecture",
+      "summary": "Exotic four-spheres and the smooth Poincaré conjecture",
+      "link": "https://github.com/openai/math/blob/main/history.md#december-4-2026",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-04T16:00:00+00:00",
+      "category": "ai",
+      "title_fa": "اوپن‌ای‌آی پیش‌چاپ‌هایی درباره حدس هموار پوانکاره در چهار بُعد منتشر کرد",
+      "summary_fa": "در مخزن ریاضی اوپن‌ای‌آی شش دست‌نوشته و یک صورت‌بندی Lean برای ساخت یک چهاربُعدی با ساختار هموار نامعمول آمده است؛ این گزارش اعلام نتیجه از سوی تیم منتشرکننده است."
+    },
+    {
+      "id": "7c1ea7018f",
+      "source": "ARC Prize",
+      "title": "ARC Prize 2026 Results and Analysis",
+      "summary": "ARC Prize 2026 Results and Analysis",
+      "link": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-04T18:00:00+00:00",
+      "category": "ai",
+      "title_fa": "نتایج ARC Prize: صدر جدول آزمون تعاملی به Tufa Labs رسید",
+      "summary_fa": "دو تیم در صدر دو آزمون ARC جایشان را با هم عوض کردند: Fields Model در ARC-AGI-2 به ۹۱٫۲۵٪ رسید و Tufa Labs در ARC-AGI-3 با ۷۲٫۵۶٪ اول شد."
+    },
+    {
+      "id": "269af86b97",
+      "source": "PlayStation Blog / Insomniac Games",
+      "title": "Marvel’s Wolverine December update",
+      "summary": "Marvel’s Wolverine December update",
+      "link": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-04T16:00:00+00:00",
+      "category": "gaming",
+      "title_fa": "ولورین حالت مرگ دائمی و چالش‌های جدید گرفت",
+      "summary_fa": "به‌روزرسانی دسامبر Marvel’s Wolverine به بازیکن انتخاب می‌دهد که ماجراجویی را در حالتی شروع کند که شکست، پیشرفت داستانش را از نو آغاز می‌کند."
+    },
+    {
+      "id": "240cfb87ee",
+      "source": "Digital Extremes",
+      "title": "Warframe: Tau, December 9",
+      "summary": "Warframe: Tau, December 9",
+      "link": "https://www.warframe.com/en/news/devstream-199-overview",
+      "comments": "",
+      "image": "",
+      "published": "2026-11-27T20:00:00+00:00",
+      "category": "gaming",
+      "title_fa": "دو روز تا عرضه Tau؛ وار‌فریم به یک منظومه تازه می‌رود",
+      "summary_fa": "Digital Extremes عرضه Tau را برای ۹ دسامبر روی همه پلتفرم‌های بازی اعلام کرده و در آخرین برنامه توسعه‌دهندگان، دو مکان و چند فعالیت تازه را نشان داده است."
+    }
+  ]
+}
