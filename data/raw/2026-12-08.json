@@ -1,90 +1,637 @@
 {
  "date": "2026-12-08",
- "fetched_at": "2026-12-08T15:30:00+00:00",
+ "fetched_at": "2026-12-08T18:40:41.151854+00:00",
  "counts": {
-  "ai": 2,
-  "tech": 2,
-  "game": 2
+  "ai": 12,
+  "game": 12,
+  "tech": 12
  },
- "feeds": [],
+ "feeds": [
+  {
+   "feed": "https://www.theverge.com/rss/index.xml",
+   "source": "The Verge",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.theverge.com/rss/games/index.xml",
+   "source": "The Verge",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+   "source": "The Verge",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://techcrunch.com/feed/",
+   "source": "TechCrunch",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://techcrunch.com/category/artificial-intelligence/feed/",
+   "source": "TechCrunch",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://feeds.arstechnica.com/arstechnica/index",
+   "source": "Ars Technica",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://arstechnica.com/gaming/feed/",
+   "source": "Ars Technica",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.wired.com/feed/rss",
+   "source": "Wired",
+   "entries": 50,
+   "error": null
+  },
+  {
+   "feed": "https://www.wired.com/feed/tag/ai/latest/rss",
+   "source": "Wired",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.engadget.com/rss.xml",
+   "source": "Engadget",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.tomshardware.com/feeds/all",
+   "source": "Tom's Hardware",
+   "entries": 50,
+   "error": null
+  },
+  {
+   "feed": "https://hnrss.org/frontpage?points=100",
+   "source": "Hacker News",
+   "entries": 17,
+   "error": null
+  },
+  {
+   "feed": "https://feeds.feedburner.com/ign/all",
+   "source": "IGN",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.gamespot.com/feeds/mashup/",
+   "source": "GameSpot",
+   "entries": 15,
+   "error": null
+  },
+  {
+   "feed": "https://www.polygon.com/rss/index.xml",
+   "source": "Polygon",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://www.eurogamer.net/feed",
+   "source": "Eurogamer",
+   "entries": 100,
+   "error": null
+  },
+  {
+   "feed": "https://www.pcgamer.com/rss/",
+   "source": "PC Gamer",
+   "entries": 50,
+   "error": null
+  },
+  {
+   "feed": "https://kotaku.com/rss",
+   "source": "Kotaku",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://www.rockpapershotgun.com/feed",
+   "source": "Rock Paper Shotgun",
+   "entries": 100,
+   "error": null
+  },
+  {
+   "feed": "https://www.gematsu.com/feed",
+   "source": "Gematsu",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://feeds.feedburner.com/venturebeat/SZYF",
+   "source": "VentureBeat",
+   "entries": 7,
+   "error": null
+  },
+  {
+   "feed": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+   "source": "MIT Technology Review",
+   "entries": 10,
+   "error": null
+  },
+  {
+   "feed": "https://openai.com/news/rss.xml",
+   "source": "OpenAI",
+   "entries": 1449,
+   "error": null
+  },
+  {
+   "feed": "https://blog.google/technology/ai/rss/",
+   "source": "Google AI",
+   "entries": 20,
+   "error": null
+  },
+  {
+   "feed": "https://deepmind.google/blog/rss.xml",
+   "source": "Google DeepMind",
+   "entries": 100,
+   "error": null
+  },
+  {
+   "feed": "https://huggingface.co/blog/feed.xml",
+   "source": "Hugging Face",
+   "entries": 930,
+   "error": null
+  }
+ ],
  "items": [
   {
-   "id": "83bee3aeca",
-   "source": "Interoperable Context",
-   "title": "Interoperable Context: Promoting greater choice across the AI ecosystem",
-   "summary": "Interoperable Context: Promoting greater choice across the AI ecosystem",
-   "link": "https://interoperable-context.org/letter",
-   "comments": "",
-   "image": "",
-   "published": "2026-12-07T00:00:00+00:00",
+   "id": "75dd402610",
+   "source": "The Verge",
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
+   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-08T18:21:20+00:00",
    "category": "ai",
-   "title_fa": "چهار شرکت برای جابه‌جایی دستورها و ابزارهای عامل‌های هوش مصنوعی هم‌پیمان شدند",
-   "summary_fa": "اوپن‌ای‌آی، مایکروسافت، انویدیا و نوشن می‌خواهند استفاده از دستورها، مهارت‌ها و منابع کاری را در چند ابزار هوش مصنوعی ساده‌تر کنند. بیانیهٔ مشترک هنوز استاندارد تازه یا زمان عرضه‌ای معرفی نمی‌کند."
+   "title_fa": "",
+   "summary_fa": ""
   },
   {
-   "id": "ecac2150e1",
-   "source": "Apple Newsroom",
-   "title": "Apple opens first European Developer Center in Berlin",
-   "summary": "Apple opens first European Developer Center in Berlin",
-   "link": "https://www.apple.com/uk/newsroom/2026/12/apple-opens-first-european-developer-center-in-berlin/",
-   "comments": "",
-   "image": "",
-   "published": "2026-12-08T00:00:00+00:00",
-   "category": "tech",
-   "title_fa": "اپل اولین مرکز توسعه‌دهندگان اروپایی‌اش را در برلین افتتاح کرد",
-   "summary_fa": "مرکز تازه در منطقهٔ میتهٔ برلین برای دسترسی تیم‌های اپ‌ساز به متخصصان و رویدادهای اپل افتتاح شد. شرکت جداگانه از جابه‌جایی بخشی از تیم مهندسی مونیخ در ژانویه خبر داد."
-  },
-  {
-   "id": "58b9919c53",
-   "source": "Bungie و PlayStation Blog",
-   "title": "Marathon Symbiosis update launches December 8",
-   "summary": "Marathon Symbiosis update launches December 8",
-   "link": "https://blog.playstation.com/2026/11/10/marathon-symbiosis-update-launches-december-8-adding-new-pve-and-pvp-modes-weapons-and-more/",
-   "comments": "",
-   "image": "",
-   "published": "2026-12-08T00:00:00+00:00",
-   "category": "game",
-   "title_fa": "آپدیت Symbiosis حالت دائمی همکاری را به Marathon می‌آورد",
-   "summary_fa": "بانجی عرضهٔ Symbiosis را برای ۸ دسامبر اعلام کرده است. Expedition رقابت با بازیکنان دیگر را کنار می‌گذارد و به‌جایش چالش‌های محیطی، اجرای گروهی و امکان ادامه برای پاداش بیشتر را می‌آورد."
-  },
-  {
-   "id": "27d5b9900f",
-   "source": "Anthropic",
-   "title": "Can coding agents accelerate social science?",
-   "summary": "Can coding agents accelerate social science?",
-   "link": "https://www.anthropic.com/research/social-science-rct",
-   "comments": "",
-   "image": "",
-   "published": "2026-12-07T00:00:00+00:00",
+   "id": "5b12e0b013",
+   "source": "Hacker News",
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "summary": "",
+   "link": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+   "comments": "https://news.ycombinator.com/item?id=50812001",
+   "image": null,
+   "published": "2026-12-08T18:09:27+00:00",
    "category": "ai",
-   "title_fa": "آزمایش Claude Code: پژوهش‌های بیشتری شروع شد، نه مقاله‌های بیشتری",
-   "summary_fa": "در یک آزمایش تصادفی روی پژوهشگران علوم اجتماعی، گروه دارای دسترسی به Claude Code حدود ۱۴ درصد پروژهٔ تجربی بیشتری شروع کرد، اما پس از شش ماه تعداد مقاله‌های ارسالی یا عمومی‌شده به‌طور معنادار بیشتر نبود."
+   "title_fa": "",
+   "summary_fa": ""
   },
   {
-   "id": "1a2d23a8d4",
-   "source": "iQOO Malaysia",
-   "title": "iQOO 16s Malaysia specifications and launch",
-   "summary": "iQOO 16s Malaysia specifications and launch",
-   "link": "https://www.iqoo.com/my/products/iqoo-16s",
-   "comments": "",
-   "image": "",
-   "published": "2026-12-08T00:00:00+00:00",
-   "category": "tech",
-   "title_fa": "iQOO 16s با باتری ۷۶۵۰ میلی‌آمپرساعتی به مالزی رسید",
-   "summary_fa": "صفحهٔ رسمی iQOO برای مدل 16s نمایشگر امولد ۶٫۵۹ اینچی با نرخ نوسازی تا ۱۴۴ هرتز و شارژ سیمی تا ۹۰ وات را فهرست کرده است. عرضهٔ گزارش‌شده مربوط به بازار مالزی است."
+   "id": "a12d468119",
+   "source": "TechCrunch",
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+   "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
+   "published": "2026-12-08T18:04:02+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
   },
   {
-   "id": "829714bac6",
-   "source": "Singularity 6 / Palia",
-   "title": "Patch Notes 0.209 – Winter's Echo: Beyond the Veil",
-   "summary": "Patch Notes 0.209 – Winter's Echo: Beyond the Veil",
-   "link": "https://palia.com/news/patch-209",
-   "comments": "",
-   "image": "",
-   "published": "2026-12-08T00:00:00+00:00",
+   "id": "c1dac84104",
+   "source": "Ars Technica",
+   "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+   "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+   "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+   "comments": null,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
+   "published": "2026-12-08T17:53:05+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "e01b5e460a",
+   "source": "Tom's Hardware",
+   "title": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
+   "summary": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
+   "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/mVqGg4z9rqtVT8b8wFP3EE-1920-80.jpg",
+   "published": "2026-12-08T17:00:07+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "618473a308",
+   "source": "Wired",
+   "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
+   "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
+   "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+   "comments": null,
+   "image": "https://media.wired.com/photos/6b17e3639a266a7cd6029ef0/191:100/w_1280,c_limit/Styles_%20Bruna%20Bismara.png",
+   "published": "2026-12-08T17:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "7f88726c32",
+   "source": "Engadget",
+   "title": "Dex is making its AI language learning camera even more useful for kids",
+   "summary": "The new Dex Pro camera is lighter and comes with a slew of new AI features.",
+   "link": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/l-intro-1796743081.jpg",
+   "published": "2026-12-08T17:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "1fc4baac72",
+   "source": "MIT Technology Review",
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "comments": null,
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
+   "published": "2026-12-08T17:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "5356b7cf09",
+   "source": "Google AI",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "comments": null,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
+   "published": "2026-12-08T17:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "7021b977ad",
+   "source": "VentureBeat",
+   "title": "AI safety scores offer little clue about whether models will follow company policy",
+   "summary": "Presented by Anaconda Read more",
+   "link": "https://venturebeat.com/security/ai-safety-scores-offer-little-clue-about-whether-models-will-follow-company-policy",
+   "comments": null,
+   "image": "https://images.ctfassets.net/jdtwqhzvc2n1/7xs82suqOa9lt61kMruhqL/960cf6f284eb86a7a64ae2440a0c48a1/AdobeStock_258655293.jpeg?w=1200&q=80",
+   "published": "2026-12-08T15:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "dae8af6d85",
+   "source": "Google DeepMind",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "summary": "",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "comments": null,
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+   "published": "2026-12-08T14:20:38+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "cc87b25e86",
+   "source": "OpenAI",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "comments": null,
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+   "published": "2026-12-08T08:00:00+00:00",
+   "category": "ai",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "f67a1a8393",
+   "source": "Polygon",
+   "title": "Black Eagle warehouse safe code location in GTA 6",
+   "summary": "Here's where to find the Black Eagle warehouse safe code in GTA 6 and how to get the Black Eagle Import M306 TMR rifle",
+   "link": "https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location/",
+   "comments": null,
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6_guide_blackeaglesafecode_lead.jpg",
+   "published": "2026-12-08T18:40:14+00:00",
    "category": "game",
-   "title_fa": "Palia با مأموریت‌های همکاری تازه به نینتندو سوییچ ۲ می‌رسد",
-   "summary_fa": "آپدیت ۰٫۲۰۹، حالت Echo Expeditions و مهارت جادوگری را به Palia می‌آورد. نسخهٔ سوییچ ۲ هم با تصویر بهبودیافته و هدف ۶۰ فریم بر ثانیه معرفی شده است."
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "ff91616c23",
+   "source": "Polygon",
+   "title": "Avengers Doomsday Brings Cyclops’ Best Costume and Steve Rogers’ Worst to Marvel Rivals",
+   "summary": "Marvel Rivals is getting special Avengers Doomsday costumes for Cyclops, Magneto, Steve Rogers, and more in season 11.5",
+   "link": "https://www.polygon.com/avengers-doomsday-marvel-rivals-cyclops-steve-rogers-magneto/",
+   "comments": null,
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/avengers-doomsday-final-trailer-screenshot.jpg",
+   "published": "2026-12-08T18:34:48+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "d9d3a796eb",
+   "source": "Kotaku",
+   "title": "Everybody Shut Up And Look: South Of Midnight Is Getting A TV Show",
+   "summary": "This is gonna be the only thing I talk about",
+   "link": "https://kotaku.com/everybody-shut-up-and-look-south-of-midnight-is-getting-a-tv-show-2001006210",
+   "comments": null,
+   "image": "https://kotaku.com/app/uploads/2025/04/6dd74cc1c514c8a28cb9fcd55a72ec85-1280x720.jpg",
+   "published": "2026-12-08T18:30:15+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "4d7a5c4264",
+   "source": "The Verge",
+   "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
+   "summary": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S / X console. \"Samsung is expanding access to GTA VI on select Samsung […]",
+   "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-08T18:14:38+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "46c91249a3",
+   "source": "IGN",
+   "title": "The SteelSeries Arctis Gamebuds (Gaming Earbuds) Drops to the Lowest Price Ever for Today Only",
+   "summary": "An excellent gift idea for a PS5, Xbox, or PC gamer who benefits from 360-degree spatial audio.",
+   "link": "https://www.ign.com/articles/steelseries-arctis-gamebuds-earbuds-deal-december-2026",
+   "comments": null,
+   "image": "https://assets-prd.ignimgs.com/2026/12/08/steelseriesarctisgamebuds-1796752989992.jpg",
+   "published": "2026-12-08T18:10:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "a2921bd8df",
+   "source": "Rock Paper Shotgun",
+   "title": "\"I don't think Telltale management believed\": How The Wolf Among Us survived false starts, sceptical execs and workplace \"madness\"",
+   "summary": "It’s a summer evening in New York City. The air is thick, the heat is oppressive, and two figures from fairytale are beating the mythical shit out of one another. One is the Woodsman, a onetime hero who’s spent the evening directing his violent, I-used-to-be-somebody anger towards a sex worker, Faith. The other is Bigby Wolf, Fabletown’s sheriff and reformed terroriser of little pigs and girls in red riding hoods. As the fight progresses, furnit…",
+   "link": "https://www.rockpapershotgun.com/i-dont-think-telltale-management-believed-how-the-wolf-among-us-survived-false-starts-sceptical-execs-and-workplace-madness",
+   "comments": null,
+   "image": "https://assetsio.gnwcdn.com/Telltale-History-Wolf-Shot-02.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "published": "2026-12-08T18:00:10+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "61475d935b",
+   "source": "GameSpot",
+   "title": "Sony’s All-Digital PlayStation Future Appears Irreversible Now – Report",
+   "summary": "While we know Sony intends to kill off its physical disc production for PlayStation games in January 2028 , there's reportedly new confirmation that the cut-off date for games to be printed on discs looms near. According to a December 8 X post from games-preservation tracker DoesItPlay, December 1, 2027 is supposedly the last day that developers can submit their games to receive a physical release. This means that, should the cut-off date prove …",
+   "link": "https://www.gamespot.com/articles/sonys-all-digital-playstation-future-appears-irreversible-now-report/",
+   "comments": null,
+   "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Corncob-TV.jpg?w=1200",
+   "published": "2026-12-08T17:26:33+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "6d5833ad9a",
+   "source": "Engadget",
+   "title": "Used parts can make for a great gaming PC if you know what you're doing",
+   "summary": "Current costs have made buying a new PC a frightening concept, but there may be a way to cobble together pre-owned hardware into a high-powered rig.",
+   "link": "https://www.engadget.com/2335580/used-parts-for-great-gaming-pc/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/used-parts-can-make-for-a-great-gaming-pc-if-you-know-what-youre-doing/l-intro-1796237971.jpg",
+   "published": "2026-12-08T17:15:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "9fe09f8f98",
+   "source": "Gematsu",
+   "title": "Ghost of Tsushima: Legends anime ‘First Look’ trailer",
+   "summary": "Aniplex and Crunchyroll have released the first look trailer for the Ghost of Tsushima: Legends, …",
+   "link": "https://www.gematsu.com/2026/12/ghost-of-tsushima-legends-anime-first-look-trailer",
+   "comments": null,
+   "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Ghost-Tsushima-Anime_12-08-26.jpg",
+   "published": "2026-12-08T17:13:55+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "8dd0775a73",
+   "source": "PC Gamer",
+   "title": "You can start earning Guild Wars 3 goodies by playing Guild Wars 2 now",
+   "summary": "Complete achievements to earn rewards in both games.",
+   "link": "https://www.pcgamer.com/games/mmo/you-can-start-earning-guild-wars-3-goodies-by-playing-guild-wars-2-now/",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/9iU3Q8cggPVZjhpxu34Nz4-1920-80.jpg",
+   "published": "2026-12-08T17:00:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "122ed0b919",
+   "source": "Eurogamer",
+   "title": "Why is Persona 4 Revival's nearly \"impossible\" Switch 2 version shipping three months late? Because of \"a lot of Unreal Engine features\", apparently",
+   "summary": "Persona 4 Revival lands on Xbox, PlayStation and PC early next year, but Nintendo Switch 2 players are going to have to wait a little bit longer before they can get their hands on the game. Why? It seems like it's all down to a bit of fog. Read more",
+   "link": "https://www.eurogamer.net/persona-4-revival-switch-2-late-port-unreal",
+   "comments": null,
+   "image": "https://assetsio.gnwcdn.com/p4r-rise-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "published": "2026-12-08T13:04:40+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "efed877fda",
+   "source": "Tom's Hardware",
+   "title": "GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in an hour",
+   "summary": "GameStop's controversial sale of over 14,000 pieces of memorabilia, built up over 30 years by Game Informer magazine staff, has reportedly been halted by eBay at the $100 million mark.",
+   "link": "https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/NJtVakvFSk8cQdEdGtnY6b-1920-80.jpg",
+   "published": "2026-12-08T12:10:00+00:00",
+   "category": "game",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "4a1fc59064",
+   "source": "Engadget",
+   "title": "Here's what you can do when your Fitbit won't sync",
+   "summary": "Having trouble syncing your workout data from your Fitbit? Learn the most common causes of syncing issues and the steps that can get your tracker working again.",
+   "link": "https://www.engadget.com/2335587/what-do-fitbit-wont-sync/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/heres-what-you-can-do-when-your-fitbit-wont-sync/l-intro-1796168782.jpg",
+   "published": "2026-12-08T18:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "4f0fee9de6",
+   "source": "Engadget",
+   "title": "NYT sues SpaceX over copyright infringement",
+   "summary": "The suit claims that Grok \"recites Times content verbatim.\"",
+   "link": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/",
+   "comments": null,
+   "image": "https://www.engadget.com/img/gallery/nyt-sues-spacex-over-copyright-infringement/l-intro-1796752297.jpg",
+   "published": "2026-12-08T17:53:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "04c39406af",
+   "source": "Ars Technica",
+   "title": "A tale of two production designs: Ramayana and Whalefall",
+   "summary": "Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.",
+   "link": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/",
+   "comments": null,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/designTOP-ALT-1152x648.jpg",
+   "published": "2026-12-08T17:42:47+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "21eed76082",
+   "source": "Ars Technica",
+   "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
+   "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
+   "link": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/",
+   "comments": null,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/01/charity.jpg",
+   "published": "2026-12-08T17:23:27+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "749c5dc272",
+   "source": "TechCrunch",
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+   "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
+   "published": "2026-12-08T17:00:38+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "681e416e3d",
+   "source": "TechCrunch",
+   "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+   "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+   "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+   "comments": null,
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680",
+   "published": "2026-12-08T17:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "a78055b496",
+   "source": "The Verge",
+   "title": "The Apple Watch Series 12 has returned to its lowest price to date",
+   "summary": "From the latest AirPods Pro to the new Amazon Echo Time, many of our favorite Black Friday deals have returned just in time for the holidays. One of our favorites extends to the Apple Watch Series 12, which has fallen to an all-time low of $299 ($100 off) at both Amazon and Best Buy in […]",
+   "link": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.png?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-08T16:43:23+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "f86781d450",
+   "source": "Tom's Hardware",
+   "title": "Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
+   "summary": "Cohesity’s CX10K pairs 14 QLC SSDs, primarily Micron’s 6600 ION, with two TLC drives for about 430TB of QLC per 1U node.",
+   "link": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/GaApRBvKnVQyVEjHYGvZDo-1920-80.png",
+   "published": "2026-12-08T16:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "cdf75252aa",
+   "source": "The Verge",
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+   "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "comments": null,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "published": "2026-12-08T16:00:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "9032d87079",
+   "source": "Hacker News",
+   "title": "Australia Post hacked, data of 5M customers accessed",
+   "summary": "",
+   "link": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+   "comments": "https://news.ycombinator.com/item?id=50809429",
+   "image": "https://static.ffx.io/images/$zoom_0.4997%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_16/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/e609b02763aa2c5e37be8776af712a54ae7c251b6186a73d7b1b03a110abf06d",
+   "published": "2026-12-08T15:15:31+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "5487792981",
+   "source": "Wired",
+   "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
+   "summary": "Laptops for college should be portable, offer long battery life, and be well priced. Based on testing hundreds of models, these are my top picks.",
+   "link": "https://www.wired.com/story/best-college-laptops/",
+   "comments": null,
+   "image": "https://media.wired.com/photos/6a2884080d6aa02c6a8ce0e6/master/pass/The-Best-Laptops-for-College-Students.jpg",
+   "published": "2026-12-08T14:30:00+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
+  },
+  {
+   "id": "599d4cf565",
+   "source": "Tom's Hardware",
+   "title": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
+   "summary": "The Dodge Momentum Index shows a nearly 26% increase year-on-year on non-residential building construction, with the growth mostly attributed to data center projects.",
+   "link": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
+   "comments": null,
+   "image": "https://cdn.mos.cms.futurecdn.net/cqnY8rTnqnhLpHddCA5qrn-1920-80.jpg",
+   "published": "2026-12-08T14:29:54+00:00",
+   "category": "tech",
+   "title_fa": "",
+   "summary_fa": ""
   }
  ]
 }
