@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-08",
+ "fetched_at": "2026-12-08T15:30:00+00:00",
+ "counts": {
+  "ai": 2,
+  "tech": 2,
+  "game": 2
+ },
+ "feeds": [],
+ "items": [
+  {
+   "id": "83bee3aeca",
+   "source": "Interoperable Context",
+   "title": "Interoperable Context: Promoting greater choice across the AI ecosystem",
+   "summary": "Interoperable Context: Promoting greater choice across the AI ecosystem",
+   "link": "https://interoperable-context.org/letter",
+   "comments": "",
+   "image": "",
+   "published": "2026-12-07T00:00:00+00:00",
+   "category": "ai",
+   "title_fa": "چهار شرکت برای جابه‌جایی دستورها و ابزارهای عامل‌های هوش مصنوعی هم‌پیمان شدند",
+   "summary_fa": "اوپن‌ای‌آی، مایکروسافت، انویدیا و نوشن می‌خواهند استفاده از دستورها، مهارت‌ها و منابع کاری را در چند ابزار هوش مصنوعی ساده‌تر کنند. بیانیهٔ مشترک هنوز استاندارد تازه یا زمان عرضه‌ای معرفی نمی‌کند."
+  },
+  {
+   "id": "ecac2150e1",
+   "source": "Apple Newsroom",
+   "title": "Apple opens first European Developer Center in Berlin",
+   "summary": "Apple opens first European Developer Center in Berlin",
+   "link": "https://www.apple.com/uk/newsroom/2026/12/apple-opens-first-european-developer-center-in-berlin/",
+   "comments": "",
+   "image": "",
+   "published": "2026-12-08T00:00:00+00:00",
+   "category": "tech",
+   "title_fa": "اپل اولین مرکز توسعه‌دهندگان اروپایی‌اش را در برلین افتتاح کرد",
+   "summary_fa": "مرکز تازه در منطقهٔ میتهٔ برلین برای دسترسی تیم‌های اپ‌ساز به متخصصان و رویدادهای اپل افتتاح شد. شرکت جداگانه از جابه‌جایی بخشی از تیم مهندسی مونیخ در ژانویه خبر داد."
+  },
+  {
+   "id": "58b9919c53",
+   "source": "Bungie و PlayStation Blog",
+   "title": "Marathon Symbiosis update launches December 8",
+   "summary": "Marathon Symbiosis update launches December 8",
+   "link": "https://blog.playstation.com/2026/11/10/marathon-symbiosis-update-launches-december-8-adding-new-pve-and-pvp-modes-weapons-and-more/",
+   "comments": "",
+   "image": "",
+   "published": "2026-12-08T00:00:00+00:00",
+   "category": "game",
+   "title_fa": "آپدیت Symbiosis حالت دائمی همکاری را به Marathon می‌آورد",
+   "summary_fa": "بانجی عرضهٔ Symbiosis را برای ۸ دسامبر اعلام کرده است. Expedition رقابت با بازیکنان دیگر را کنار می‌گذارد و به‌جایش چالش‌های محیطی، اجرای گروهی و امکان ادامه برای پاداش بیشتر را می‌آورد."
+  },
+  {
+   "id": "27d5b9900f",
+   "source": "Anthropic",
+   "title": "Can coding agents accelerate social science?",
+   "summary": "Can coding agents accelerate social science?",
+   "link": "https://www.anthropic.com/research/social-science-rct",
+   "comments": "",
+   "image": "",
+   "published": "2026-12-07T00:00:00+00:00",
+   "category": "ai",
+   "title_fa": "آزمایش Claude Code: پژوهش‌های بیشتری شروع شد، نه مقاله‌های بیشتری",
+   "summary_fa": "در یک آزمایش تصادفی روی پژوهشگران علوم اجتماعی، گروه دارای دسترسی به Claude Code حدود ۱۴ درصد پروژهٔ تجربی بیشتری شروع کرد، اما پس از شش ماه تعداد مقاله‌های ارسالی یا عمومی‌شده به‌طور معنادار بیشتر نبود."
+  },
+  {
+   "id": "1a2d23a8d4",
+   "source": "iQOO Malaysia",
+   "title": "iQOO 16s Malaysia specifications and launch",
+   "summary": "iQOO 16s Malaysia specifications and launch",
+   "link": "https://www.iqoo.com/my/products/iqoo-16s",
+   "comments": "",
+   "image": "",
+   "published": "2026-12-08T00:00:00+00:00",
+   "category": "tech",
+   "title_fa": "iQOO 16s با باتری ۷۶۵۰ میلی‌آمپرساعتی به مالزی رسید",
+   "summary_fa": "صفحهٔ رسمی iQOO برای مدل 16s نمایشگر امولد ۶٫۵۹ اینچی با نرخ نوسازی تا ۱۴۴ هرتز و شارژ سیمی تا ۹۰ وات را فهرست کرده است. عرضهٔ گزارش‌شده مربوط به بازار مالزی است."
+  },
+  {
+   "id": "829714bac6",
+   "source": "Singularity 6 / Palia",
+   "title": "Patch Notes 0.209 – Winter's Echo: Beyond the Veil",
+   "summary": "Patch Notes 0.209 – Winter's Echo: Beyond the Veil",
+   "link": "https://palia.com/news/patch-209",
+   "comments": "",
+   "image": "",
+   "published": "2026-12-08T00:00:00+00:00",
+   "category": "game",
+   "title_fa": "Palia با مأموریت‌های همکاری تازه به نینتندو سوییچ ۲ می‌رسد",
+   "summary_fa": "آپدیت ۰٫۲۰۹، حالت Echo Expeditions و مهارت جادوگری را به Palia می‌آورد. نسخهٔ سوییچ ۲ هم با تصویر بهبودیافته و هدف ۶۰ فریم بر ثانیه معرفی شده است."
+  }
+ ]
+}
