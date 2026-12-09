@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "fetched_at": "2026-12-09T15:30:00+00:00",
+  "counts": {
+    "tech": 2,
+    "game": 2,
+    "ai": 2
+  },
+  "feeds": [],
+  "items": [
+    {
+      "id": "55db710f12",
+      "source": "Google Quantum AI",
+      "title": "Bringing a Google quantum computer to MIT’s campus",
+      "summary": "Bringing a Google quantum computer to MIT’s campus",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/google-quantum-computer-mit/",
+      "comments": "",
+      "image": "/og/2026-12-09/55db710f12.png",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "tech",
+      "title_fa": "گوگل نخستین رایانهٔ کوانتومی تجاریِ مستقر در محل مشتری را به MIT می‌برد",
+      "summary_fa": "طبق قرارداد چندساله، گوگل سامانه‌ای اختصاصی را در آزمایشگاه تازهٔ MIT نصب و اداره می‌کند. نصب قرار است در سال ۲۰۲۷ آغاز شود."
+    },
+    {
+      "id": "6347aa65ef",
+      "source": "Samsung Global Newsroom",
+      "title": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+      "summary": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+      "link": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth",
+      "comments": "",
+      "image": "/og/2026-12-09/6347aa65ef.png",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "tech",
+      "title_fa": "سامسونگ برای خرید شرکت خنک‌سازی مودکسوس توافق کرد",
+      "summary_fa": "سامسونگ ارزش سهام معاملهٔ خرید مودکسوس را حدود ۱۴٫۵ میلیارد دلار اعلام کرد. نهایی‌شدن معامله به رأی سهام‌داران و مجوز نهادهای ناظر بستگی دارد."
+    },
+    {
+      "id": "6ee294ea03",
+      "source": "Mojang و Minecraft Feedback",
+      "title": "Minecraft: Bedrock Edition 26.70 Changelog",
+      "summary": "Minecraft: Bedrock Edition 26.70 Changelog",
+      "link": "https://feedback.minecraft.net/hc/en-us/articles/50315932701837-Minecraft-Bedrock-Edition-26-70-Changelog",
+      "comments": "",
+      "image": "/og/2026-12-09/6ee294ea03.png",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "game",
+      "title_fa": "ماینکرفت با Deep Freeze غار یخی و فهرست پخش گرفت",
+      "summary_fa": "به‌روزرسانی رایگان Deep Freeze برای Java و Bedrock منتشر شد. غار یخی، زامبی Frostbite، بلوک‌های تازه و فهرست پخش جعبهٔ موسیقی از افزوده‌های آن هستند."
+    },
+    {
+      "id": "08691bfd19",
+      "source": "Arrowhead Game Studios / PlayStation Blog",
+      "title": "Invasion of the Automatons in Helldivers 2’s Wings of Annihilation Major Update, out now",
+      "summary": "Invasion of the Automatons in Helldivers 2’s Wings of Annihilation Major Update, out now",
+      "link": "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/",
+      "comments": "",
+      "image": "/og/2026-12-09/08691bfd19.png",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "game",
+      "title_fa": "آپدیت بزرگ Helldivers 2 رسید؛ همکاری با Dune یک هفته بعد می‌آید",
+      "summary_fa": "اروهد Wings of Annihilation را منتشر کرد و هفت مینی‌گیم تازه برای پایانه‌های مأموریت اضافه شد. بستهٔ همکاری با Dune برای ۱۵ دسامبر برنامه‌ریزی شده است."
+    },
+    {
+      "id": "7a5f8e3f33",
+      "source": "Google Cloud Blog",
+      "title": "Scaling the Gemini agent for every business",
+      "summary": "Scaling the Gemini agent for every business",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "comments": "",
+      "image": "/og/2026-12-09/7a5f8e3f33.png",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "ai",
+      "title_fa": "عامل سازمانی Gemini به Workspace می‌آید و امکان انتخاب Claude را می‌دهد",
+      "summary_fa": "گوگل عرضهٔ گسترده‌تر عامل Gemini را از ۹ دسامبر آغاز کرد. مدیران می‌توانند دسترسی به دو مدل Claude را فعال کنند؛ مدل‌های OpenAI قرار است هفتهٔ بعد به‌صورت پیش‌نمایش اضافه شوند."
+    },
+    {
+      "id": "a71e9b08e4",
+      "source": "Roblox Newsroom",
+      "title": "Scaling Build for the U.S. and Beyond",
+      "summary": "Scaling Build for the U.S. and Beyond",
+      "link": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
+      "comments": "",
+      "image": "/og/2026-12-09/a71e9b08e4.png",
+      "published": "2026-12-08T00:00:00+00:00",
+      "category": "ai",
+      "title_fa": "عرضهٔ ابزار بازی‌سازی هوش مصنوعی Roblox Build در آمریکا آغاز شد",
+      "summary_fa": "بازیکنان واجد شرایط آمریکا به‌تدریج می‌توانند با توصیف متنی نمونهٔ بازی بسازند و آن را آزمایش کنند. دسترسی برای ساخت و نمایش بازی به گروه‌های سنی مختلف یکسان نیست."
+    }
+  ]
+}
