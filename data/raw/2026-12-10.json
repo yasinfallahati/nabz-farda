@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10T15:30:00+00:00",
+  "counts": {
+    "tech": 2,
+    "game": 2,
+    "ai": 2
+  },
+  "feeds": [],
+  "items": [
+    {
+      "id": "47eb6a8070",
+      "source": "Samsung US Newsroom",
+      "title": "Intelligent Eyewear is now available for purchase",
+      "summary": "Intelligent Eyewear is now available for purchase",
+      "link": "https://news.samsung.com/us/samsung-announces-u-s-release-intelligent-eyewear-bringing-smart-way-world/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "tech",
+      "title_fa": "فروش عینک‌های هوشمند سامسونگ با Gemini در آمریکا آغاز شد",
+      "summary_fa": "سامسونگ شروع فروش مجموعهٔ عینک‌های هوشمند خود در آمریکا را تأیید کرد. فریم‌های Warby Parker و Gentle Monster از دستیار صوتی گوگل استفاده می‌کنند."
+    },
+    {
+      "id": "0375c3d017",
+      "source": "Rivian",
+      "title": "Rivian Autonomy & AI Day 2026",
+      "summary": "Rivian Autonomy & AI Day 2026",
+      "link": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "tech",
+      "title_fa": "ریویان از خودروی D2 برای سرویس آیندهٔ اوبر رونمایی کرد",
+      "summary_fa": "ریویان مدل D2 را به‌عنوان خودروی ویژهٔ سفرهای بدون راننده معرفی کرد؛ شروع برنامه برای ۲۰۲۸ است. قابلیت رانندگی تحت نظارت در خودروهای شخصی مسیر جداگانه‌ای دارد."
+    },
+    {
+      "id": "b460532e10",
+      "source": "LEVEL5",
+      "title": "Professor Layton and the New World of Steam Launches Today",
+      "summary": "Professor Layton and the New World of Steam Launches Today",
+      "link": "https://www.layton.jp/jouki/en-us/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "game",
+      "title_fa": "پروفسور لیتون با معماهای «دنیای بخار» برگشت",
+      "summary_fa": "LEVEL5 از عرضهٔ ماجراجویی تازهٔ پروفسور لیتون برای هر دو نسل Switch، پلی‌استیشن ۵ و رایانه از طریق Steam خبر داد."
+    },
+    {
+      "id": "b53ab2366c",
+      "source": "The Game Awards",
+      "title": "The Game Awards 2026 livestream schedule",
+      "summary": "The Game Awards 2026 livestream schedule",
+      "link": "https://thegameawards.com/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "game",
+      "title_fa": "پخش زندهٔ The Game Awards بامداد جمعه شروع می‌شود",
+      "summary_fa": "طبق زمان‌بندی رسمی، پخش مراسم ساعت ۴ بامداد جمعه ۲۰ آذر به وقت ایران شروع می‌شود. نتیجهٔ جایزه‌ها هنوز مشخص نیست."
+    },
+    {
+      "id": "a4efc965a7",
+      "source": "OpenAI Research",
+      "title": "Inference Water and Energy Use",
+      "summary": "Inference Water and Energy Use",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-09T00:00:00+00:00",
+      "category": "ai",
+      "title_fa": "گزارش OpenAI: برق و آبِ پاسخ‌دادن به درخواست‌ها چطور برآورد شد؟",
+      "summary_fa": "پژوهش OpenAI برای نمونه‌ای از درخواست‌های ژوئیه، میانهٔ مصرف برق را ۰٫۳۳ وات‌ساعت برآورد کرد. برآورد مصرف مستقیمِ آب با مصرف مرتبط با تولید برق جداست."
+    },
+    {
+      "id": "9223245df5",
+      "source": "Google DeepMind",
+      "title": "These organizations are applying AI to climate and nature solutions",
+      "summary": "These organizations are applying AI to climate and nature solutions",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "ai",
+      "title_fa": "۱۶ تیم در سنگاپور ابزارهای هوش مصنوعی برای کشاورزی و طبیعت را نشان دادند",
+      "summary_fa": "در روز ارائهٔ شتاب‌دهندهٔ DeepMind، تیم‌های آسیا-اقیانوسیه از هشدارهای کشاورزی تا پایش ماهواره‌ای جنگل‌های ساحلی، نتایج اجرای پروژه‌هایشان را ارائه کردند."
+    }
+  ]
+}
