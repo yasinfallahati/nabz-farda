@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-11",
+  "fetched_at": "2026-12-11T15:33:23+00:00",
+  "counts": {
+    "game": 2,
+    "tech": 2,
+    "ai": 2
+  },
+  "feeds": [],
+  "items": [
+    {
+      "id": "753dcfd149",
+      "source": "The Game Awards",
+      "title": "Game of the Year winner: Grand Theft Auto VI",
+      "summary": "Game of the Year winner: Grand Theft Auto VI",
+      "link": "https://thegameawards.com/winners/game-of-the-year",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-11T00:00:00+00:00",
+      "category": "game",
+      "title_fa": "GTA VI بازی سال ۲۰۲۶ شد",
+      "summary_fa": "بازی راک‌استار جایزهٔ اصلی The Game Awards را گرفت و در همان مراسم در هشت بخش برنده شد؛ از روایت و کارگردانی تا رأی بازیکنان."
+    },
+    {
+      "id": "ed13c14c61",
+      "source": "Xbox Wire",
+      "title": "Spyro: A Realm Beyond Arrives April 2, 2027",
+      "summary": "Spyro: A Realm Beyond Arrives April 2, 2027",
+      "link": "https://news.xbox.com/en-us/2026/12/10/spyro-a-realm-beyond-arrives-april-2-2027/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-11T00:00:00+00:00",
+      "category": "game",
+      "title_fa": "اسپایرو در یک دنیای باز برمی‌گردد؛ تاریخ عرضه مشخص شد",
+      "summary_fa": "تریلر گیم‌پلی Spyro: A Realm Beyond در The Game Awards پرواز آزاد اژدهای بنفش و جهان پیوستهٔ بازی را نشان داد. تاریخ اعلام‌شدهٔ انتشار ۲ آوریل ۲۰۲۷ است."
+    },
+    {
+      "id": "ae059be6ba",
+      "source": "Huawei Global",
+      "title": "HUAWEI Innovative Product Launch — Pura X Max",
+      "summary": "HUAWEI Innovative Product Launch — Pura X Max",
+      "link": "https://consumer.huawei.com/en/press/events/2026/huawei-innovative-product-launch-december-10/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "tech",
+      "title_fa": "هواوی تاشوی عریض Pura X Max را در استانبول معرفی کرد",
+      "summary_fa": "Pura X Max با نمایشگر بیرونی ۵٫۴ اینچی و داخلی ۷٫۷ اینچی در رویداد جهانی هواوی معرفی شد. ایدهٔ طراحی این است که حتی قبل از باز کردن گوشی، صفحهٔ بیرونی فضای کافی داشته باشد."
+    },
+    {
+      "id": "776e1f2f52",
+      "source": "European Space Agency",
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "summary": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "tech",
+      "title_fa": "دو مدارگرد مستقل برای اولین بار هم‌زمان دور عطارد می‌چرخند",
+      "summary_fa": "آژانس‌های فضایی اروپا و ژاپن جدایی دو مدارگرد BepiColombo را تأیید کردند. یکی روی سطح و ساختار عطارد تمرکز می‌کند و دیگری محیط مغناطیسی اطراف سیاره را بررسی خواهد کرد."
+    },
+    {
+      "id": "5c32d3a91d",
+      "source": "Google DeepMind",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "Accurate, robust transcription for real-world audio",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "ai",
+      "title_fa": "گوگل دو مدل تازه برای پیاده‌کردن تماس و ضبط‌های طولانی معرفی کرد",
+      "summary_fa": "Gemini Transcribe Live 1 برای گفتار زنده، حتی روی خطوط تلفنی، طراحی شده است. مدل Transcribe 1 می‌تواند فایل ضبط‌شدهٔ حداکثر هشت‌ساعته را با زمان‌بندی کلمه‌ها به متن برگرداند."
+    },
+    {
+      "id": "27d1cb96a5",
+      "source": "Anthropic",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "link": "https://www.anthropic.com/news/risk-report-updates",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-10T00:00:00+00:00",
+      "category": "ai",
+      "title_fa": "آنتروپیک ارزیابی ریسک پژوهش خودکار هوش مصنوعی را تغییر داد",
+      "summary_fa": "آنتروپیک می‌گوید دیگر با اطمینان نمی‌تواند ریسک خودکار شدن تحقیق و توسعهٔ مدل‌ها را «پایین» بداند. این ارزیابی دربارهٔ مدل‌های داخلی است و خبر ساخت کامل یک مدل به‌دست هوش مصنوعی نیست."
+    }
+  ]
+}
