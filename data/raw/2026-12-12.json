@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-12T15:31:13+00:00",
+  "counts": {
+    "ai": 2,
+    "game": 2,
+    "tech": 2
+  },
+  "feeds": [],
+  "items": [
+    {
+      "id": "622c21d527",
+      "source": "OpenAI",
+      "title": "Introducing GPT-6.3 Astra",
+      "summary": "Introducing GPT-6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-11T19:00:00+00:00",
+      "category": "ai",
+      "title_fa": "GPT‑6.3 Astra صدا و حرکت ویدیو را مستقیم تحلیل می‌کند",
+      "summary_fa": "OpenAI عرضهٔ GPT‑6.3 Astra را برای ChatGPT، کدکس و API آغاز کرد. مدل تازه می‌تواند هم‌زمان صدا و حرکت تصویر را بررسی کند و در کدکس برای بعضی کارهای طولانی زمان بیشتری بگیرد."
+    },
+    {
+      "id": "34019ad799",
+      "source": "Google DeepMind",
+      "title": "Easing power grid congestion",
+      "summary": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-11T14:59:00+00:00",
+      "category": "ai",
+      "title_fa": "دیپ‌مایند دو مدل برای کاهش فشار روی خطوط برق آزمایش کرد",
+      "summary_fa": "مدل‌های CANOS در شبکه‌های شبیه‌سازی‌شده برای کم‌کردن اضافه‌بار خطوط برق پیشنهاد دادند. دیپ‌مایند در دو آزمایش جداگانه کاهش ۳۱ و ۲۱ درصدی گزارش کرد؛ این نتیجه از شبکهٔ زنده نیست."
+    },
+    {
+      "id": "33714bcbbd",
+      "source": "2K",
+      "title": "A New Era of BioShock Begins Now",
+      "summary": "A New Era of BioShock Begins Now",
+      "link": "https://newsroom.2k.com/news/a-new-era-of-bioshock-begins-now",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-11T04:00:00+00:00",
+      "category": "game",
+      "title_fa": "بایوشاک به رپچر برمی‌گردد؛ یک بازی تازه هم در راه است",
+      "summary_fa": "۲K از بازسازی کامل BioShock اصلی برای اوایل ۲۰۲۸ و بازی مستقل BioShock Memento Mori رونمایی کرد. پروژهٔ دوم بعد از بازسازی می‌آید و هنوز تاریخ مشخصی ندارد."
+    },
+    {
+      "id": "5a1e0ad4f1",
+      "source": "Grinding Gear Games",
+      "title": "Path of Exile 2 Fully Releases Soon - What You Need to Know",
+      "summary": "Path of Exile 2 Fully Releases Soon - What You Need to Know",
+      "link": "https://store.steampowered.com/news/app/2694490/view/561424071056687771",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-11T19:00:00+00:00",
+      "category": "game",
+      "title_fa": "Path of Exile 2 از دسترسی زودهنگام خارج شد",
+      "summary_fa": "نسخهٔ ۱٫۰ نقش‌آفرینی Grinding Gear Games طبق برنامهٔ رسمی از ۱۱ دسامبر رایگان برای شروع بازی شد؛ دو فصل داستانی و دو کلاس هم در نسخهٔ کامل اضافه شده‌اند."
+    },
+    {
+      "id": "f88f327731",
+      "source": "Google Fitbit",
+      "title": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
+      "summary": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
+      "link": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-10T12:00:00+00:00",
+      "category": "tech",
+      "title_fa": "Fitbit Air برای شنا و ۱۲ ورزش تازه به‌روز شد",
+      "summary_fa": "به‌روزرسانی نرم‌افزاری Fitbit Air ثبت ضربان حین تمرین شنا و حالت‌های ورزشی تازه‌ای مثل بسکتبال، فوتبال و دوچرخه‌سواری کوهستان را اضافه می‌کند."
+    },
+    {
+      "id": "4efd26a581",
+      "source": "Council of the European Union",
+      "title": "Council and Parliament secure agreement on digital euro and cash safeguards",
+      "summary": "Council and Parliament secure agreement on digital euro and cash safeguards",
+      "link": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+      "comments": "",
+      "image": "",
+      "published": "2026-12-10T01:30:00+00:00",
+      "category": "tech",
+      "title_fa": "توافق سیاسی اروپا بر سر یوروی دیجیتال؛ هنوز نه عرضه و نه حذف پول نقد",
+      "summary_fa": "شورای اتحادیهٔ اروپا و پارلمان روی چارچوب یوروی دیجیتال توافق سیاسی کردند. متن باید رسمی تصویب شود و برنامهٔ آزمایشی احتمالی سال ۲۰۲۷ تاریخ عرضهٔ عمومی نیست."
+    }
+  ]
+}
